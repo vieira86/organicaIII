@@ -273,6 +273,12 @@ section{ padding: 48px 0; }
   border-color: rgba(167,139,250,0.3);
 }
 
+.cat-tag.yellow{
+  background: rgba(253,224,71,0.14);
+  color: #fde047;
+  border-color: rgba(253,224,71,0.4);
+}
+
 /* .cat-tag.yellow{
   background: rgba(196, 236, 86, 0.12);
   color: var(--accent-3);
@@ -343,6 +349,12 @@ section{ padding: 48px 0; }
   font-size: 0.78rem;
   margin-top: 2px;
 }
+/* Card especial: Prova Final (Elucidação Estrutural) */
+.material-card.prova-final{ border-color: rgba(250,204,21,0.45); }
+.material-card.prova-final h3{ color: #facc15; }      /* cor do TÍTULO */
+.material-card.prova-final p{ color: #fef9c3; }       /* cor do texto do card */
+.material-card.prova-final:hover{ border-color: #facc15; }
+
 .material-card.soon{
   opacity: 0.55;
 }
